@@ -6,5 +6,8 @@
 
 ## Relação das tabelas
 
-<img width="526" height="432" alt="Relação das tabelas" src="https://github.com/user-attachments/assets/135a8e3c-8be6-4591-8b34-086f11bc6c15" />
+<img width="526" height="475" alt="Relação das tabelas" src="https://github.com/user-attachments/assets/569fd160-a198-4f74-904e-a44fe2486675" />
 
+## Funcionalidades
+
+<img width="532" height="847" alt="funcionalidades" src="https://github.com/user-attachments/assets/106633e8-0c84-4c92-b178-b96462295a50" />
